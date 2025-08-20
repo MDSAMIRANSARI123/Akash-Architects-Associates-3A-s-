@@ -1,0 +1,309 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="akasharch.master.cs" Inherits="akasharch" %>
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <meta charset="utf-8" />
+    <meta name="description" content="Akash Architect & Associates is one among the new emerging architect and interior designing company in Bhubaneswar near Chintamaniswar" />
+    <meta name="keywords" content="architect in bhubaneswar,akash architect bhubaneswar,interior designing bhubaneswar,akash architect bhubaneswar,best interior designer in bhubaneswar" />
+    <meta name="author" content="Akash Architect & Associate" />
+
+    <title>Akash Architect || best architect in odisha</title>
+
+    <link rel="icon" type="image/png" href="img/favicon.png" />
+
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+    <link rel="apple-touch-icon" sizes="57x57" href="img/apple-touch-icon-57x57.png" />
+    <link rel="apple-touch-icon" sizes="72x72" href="img/apple-touch-icon-72x72.png" />
+    <link rel="apple-touch-icon" sizes="76x76" href="img/apple-touch-icon-76x76.png" />
+    <link rel="apple-touch-icon" sizes="114x114" href="img/apple-touch-icon-114x114.png" />
+    <link rel="apple-touch-icon" sizes="120x120" href="img/apple-touch-icon-120x120.png" />
+    <link rel="apple-touch-icon" sizes="144x144" href="img/apple-touch-icon-144x144.png" />
+    <link rel="apple-touch-icon" sizes="152x152" href="img/apple-touch-icon-152x152.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon-180x180.png" />
+
+    <link href="https://fonts.googleapis.com/css?family=Poppins:400,500,600,700,800" rel="stylesheet" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/magnific-popup.css" />
+    <link rel="stylesheet" href="css/owl.carousel.min.css" />
+    <link rel="stylesheet" href="css/animate.css" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="css/meanmenu.min.css" />
+    <link rel="stylesheet" href="css/icofont.min.css" />
+    <link rel="stylesheet" href="css/linearicons-min.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+
+
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+
+
+
+
+            <header class="header-sec">
+
+                <div class="header-top">
+                    <div class="container">
+                        <div class="row">
+
+                            <div class="col-md-3 col-sm-12 col-xs-8">
+                                <div class="logo">
+                                    <a href="index.aspx">
+                                        <img src="img/logo.png" alt="" /></a>
+                                </div>
+                            </div>
+
+                            <div class="col-md-6 col-sm-8">
+                                <div class="header-bar-inner">
+                                    <div class="header-left">
+                                        <span class="contact-tp-title">Need Help?</span>
+                                        <ul>
+                                            <li><i class="icofont-telephone"></i>+91 98613 05007</li>
+                                            <li><i class="icofont-email"></i><a href="#" class="__cf_email__" data-cfemail="f59c9b939ab5969a9b9c8d8587908686db969a98"></a>info@akasharchitect.com</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-3 col-sm-4">
+                                <div class="header-top-right">
+                                    <div class="header-right-div">
+                                        <div class="soical-profile">
+                                            <ul>
+                                                <li><a href="https://www.facebook.com/Ar.Akash07/" target="_blank"><i class="icofont-facebook"></i></a></li>
+                                                <li><a href="#"><i class="icofont-twitter"></i></a></li>
+                                                <li><a href="#"><i class="icofont-linkedin"></i></a></li>
+                                                <li><a href="#"><i class="icofont-skype"></i></a></li>
+                                                <li><a href="#"><i class="icofont-pinterest"></i></a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="hd-sec">
+                    <div class="container">
+                        <div class="row">
+
+                            <div class="col-md-3 col-xs-8 responsive-logo">
+                                <a href="index.aspx">
+                                    <img src="img/logo.png" alt="" /></a>
+                            </div>
+
+
+                            <div class="mobile-nav-menu"></div>
+                            <div class="col-md-9 col-sm-9 nav-menu">
+                                <div class="menu">
+                                    <nav id="main-menu" class="main-menu">
+                                        <ul>
+                                            <li><a href="index.aspx"><span class="icofont-home"></span></a></li>
+                                            <li><a href="#">About Us</a>
+                                                <ul>
+                                                    <li><a href="aboutus.aspx">About Our Company</a></li>
+                                                    <li><a href="infrastructure.aspx">Infrastructure & Resources</a></li>
+                                                    <li><a href="chairman.aspx">Chairman's Desk</a></li>
+
+                                                </ul>
+                                            </li>
+                                            <li><a href="#">Our Strength</a>
+                                                <ul>
+                                                    <li><a href="soundengineering.aspx">Sound Engineering</a></li>
+                                                    <li><a href="drawing.aspx">Quality Drawing</a></li>
+                                                    <li><a href="teamwork.aspx">Teamwork</a></li>
+                                                    <li><a href="ourteam.aspx">Our Team</a></li>
+                                                </ul>
+                                            </li>
+                                            <li><a href="service.aspx">Services</a></li>
+                                            <li><a href="certificate.aspx">Certificates</a></li>
+                                            <li><a href="#">Project</a>
+                                                <ul>
+                                                    <li><a href="exterior.aspx">Exterior</a></li>
+                                                    <li><a href="interior.aspx">Interior</a></li>
+                                                    <li><a href="liveproject.aspx">Live Project</a></li>
+                                                </ul>
+                                            </li>
+                                            <li><a href="enquiry.aspx">Enquiry</a></li>
+                                            <li><a href="contactus.aspx">Contact Us</a></li>
+                                        </ul>
+                                    </nav>
+
+                                </div>
+                            </div>
+
+
+                            <div class="col-md-3 col-sm-3 applay-button-area">
+                                <div class="applay-button">
+                                    <a href="enquiry.aspx"><span class="lnr lnr-phone-handset"></span>Get Quotation <span class="lnr lnr-arrow-right"></span></a>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+            </header>
+
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d14971.656909896448!2d85.8471472!3d20.2623917!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x83d6aebe2274a87!2sAkash%20Architect%20%26%20Associates!5e0!3m2!1sen!2sin!4v1587852761960!5m2!1sen!2sin" width="100%" height="450" frameborder="0" style="border: 0;" allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>
+            <footer class="footer">
+                <div class="footer-overlay"></div>
+
+                <div class="footer-sec">
+                    <div class="container">
+                        <div class="row">
+
+                            <div class="col-md-4 col-sm-6 footer-widget">
+                                <div class="footer-wedget-one">
+                                    <h2>About us</h2>
+                                    <p style="text-align: justify">Akash Architects & Associates (3A's) is a rapidly expanding firm of designers, Planers Engineers, Consultants and Technical specialists offering a broad range of professional services in the field of civil engineering, Architectural and Environmental Engineering .... <a href="aboutus.aspx" style="color: red">read more</a> </p>
+                                    <div class="email-subscription">
+                                        <h3 class="news-letter">Email Subscription Now</h3>
+
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div class="col-md-3 col-sm-6 footer-widget">
+                                <div class="footer-widget-menu">
+                                    <h2>our Service</h2>
+                                    <ul>
+                                        <li><a href="#">Repair service</a></li>
+                                        <li><a href="#">Expert Mechanical</a></li>
+                                        <li><a href="#">Apartment Design</a></li>
+                                        <li><a href="#">House Planing</a></li>
+                                        <li><a href="#">Repair welding</a></li>
+                                        <li><a href="#">Architectural Design</a></li>
+                                        <li><a href="#">Construction Management</a></li>
+                                        <li><a href="#">Appartment Management</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+
+
+                            <div class="col-md-2 col-sm-6 footer-widget">
+                                <div class="footer-widget-menu">
+                                    <h2>useful link</h2>
+                                    <ul>
+                                        <li><a href="AdminLogin.aspx">Admin Login</a></li>
+                                        <li><a href="#">latest project</a></li>
+                                        <li><a href="#">faq</a></li>
+                                        <li><a href="#">Contact Us</a></li>
+                                        <li><a href="#">site map</a></li>
+                                        <li><a href="#">why choose us</a></li>
+                                        <li><a href="#">Complate Project</a></li>
+                                        <li><a href="#">Privacy Policy</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+
+
+                            <div class="col-md-3 col-sm-6 footer-widget">
+                                <div class="footer-wedget-four">
+                                    <div class="footer-contact-inner">
+                                        <div class="footer-contact-info">
+                                            <div class="footer-contact-info-icon">
+                                                <i class="icofont-google-map"></i>
+                                            </div>
+                                            <div class="footer-contact-info-text">
+                                                <span>Duplex No:-14, Metro Cottage, Chintamaniswar,</span>
+                                                <span>Bhubaneswar - 06</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="footer-contact-inner">
+                                        <div class="footer-contact-info">
+                                            <div class="footer-contact-info-icon">
+                                                <i class="icofont-email"></i>
+                                            </div>
+                                            <div class="footer-contact-info-text">
+                                                <span><a href="#" class="__cf_email__" data-cfemail="bac3d5cfc8d7dbd3d6faddd7dbd3d694d9d5d7">akaaa007@gmail.com</a></span>
+                                                <span><a href="#" class="__cf_email__" data-cfemail="0f666169604f6c606166777f7d6a7c7c216c6062"></a></span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="footer-contact-inner">
+                                        <div class="footer-contact-info">
+                                            <div class="footer-contact-info-icon">
+                                                <i class="icofont-telephone"></i>
+                                            </div>
+                                            <div class="footer-contact-info-text">
+                                                <span>+91-9861305007</span>
+                                                <span>+91-8328817977</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="footer-social">
+                                        <ul>
+                                            <li><a href="https://www.facebook.com/Ar.Akash07/"><i class="icofont-facebook"></i></a></li>
+                                            <li><a href="#"><i class="icofont-twitter"></i></a></li>
+                                            <li><a href="#"><i class="icofont-linkedin"></i></a></li>
+                                            <li><a href="#"><i class="icofont-skype"></i></a></li>
+                                            <li><a href="#"><i class="icofont-pinterest"></i></a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="footer-bottom-sec">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-md-4 col-sm-4">
+                                <div class="copy-right">
+                                    <span>&copy; 2016 Akash Architects & Associates. </span>
+                                </div>
+                            </div>
+                            <div class="col-md-4 col-sm-4">
+                                <div class="footer-logo">
+                                    <a href="index.aspx">
+                                        <img src="img/ft-logo.png" alt="" /></a>
+                                </div>
+                            </div>
+                            <div class="col-md-4 col-sm-4">
+                                <div class="site-developer">
+                                    <span>Design by <a href="http://infoerasoftware.com/" target="_blank">Info Era Software Services Pvt. Ltd.</a></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </footer>
+
+
+            <script data-cfasync="false" src="../../../cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+            <script src="js/jquery-2.2.4.min.js"></script>
+            <script src="js/bootstrap.min.js"></script>
+            <script src="js/isotope.pkgd.min.js"></script>
+            <script src="js/jquery.magnific-popup.min.js"></script>
+            <script src="js/owl.carousel.min.js"></script>
+            <script src="js/owl.animate.js"></script>
+            <script src="js/jquery.scrollUp.min.js"></script>
+            <script src="js/jquery.counterup.min.js"></script>
+            <script src="js/modernizr.min.js"></script>
+            <script src="js/waypoints.min.js"></script>
+            <script src="js/jquery.meanmenu.min.js"></script>
+            <script src="js/imagesloaded.pkgd.min.js"></script>
+            <script src="js/custom.js"></script>
+
+        </div>
+    </form>
+</body>
+</html>

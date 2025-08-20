@@ -1,0 +1,34 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+using System.IO;
+using System.Data;
+using System.Data.SqlClient;
+using System.Web.UI.HtmlControls;
+
+public partial class interior : System.Web.UI.Page
+{
+    int count = 0;
+    Class1 obj = new Class1();
+    protected void Page_Load(object sender, EventArgs e)
+    {
+        if (!IsPostBack)
+        {
+            interirex();
+        }
+    }
+    public void interirex()
+    {
+        obj.con.Open();
+        SqlCommand cmd = new SqlCommand("select * from interior_resd", obj.con);
+        SqlDataAdapter da = new SqlDataAdapter(cmd);
+        DataTable dt = new DataTable();
+        da.Fill(dt);
+        ListView1.DataSource = dt;
+        ListView1.DataBind();
+
+    }
+}
